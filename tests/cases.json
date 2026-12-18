@@ -1,0 +1,12 @@
+{
+  "resilience_buffers_roundtrip": {
+    "arc": true,
+    "out": "tests/conformance/resilience_buffers_roundtrip.out",
+    "src": "tests/conformance/resilience_buffers_roundtrip.zan"
+  },
+  "resilience_policy": {
+    "arc": true,
+    "out": "tests/conformance/resilience_policy.out",
+    "src": "tests/conformance/resilience_policy.zan"
+  }
+}
